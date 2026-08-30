@@ -11,7 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
         libjpeg-turbo8-dev \
         clang-${LLVM} llvm-${LLVM} llvm-${LLVM}-dev lld-${LLVM} \
         python3 python3-dev python3-pip python3-venv python3-pil \
-        unzip zip xz-utils tar xxd vim gdb file \
+        unzip zip xz-utils tar xxd vim gdb file libsodium-dev libssl-dev zlib1g-dev ca-certificates \
     && rm -rf /var/lib/apt/lists/*
 
 RUN update-alternatives --install /usr/bin/clang clang /usr/bin/clang-${LLVM} 100 \
